@@ -1,0 +1,16 @@
+{
+  "name": "little-stories",
+  "owner": {
+    "name": "Little Stories"
+  },
+  "metadata": {
+    "description": "Little Stories' own Claude plugins."
+  },
+  "plugins": [
+    {
+      "name": "central-brain",
+      "source": "./plugins/central-brain",
+      "description": "Central Brain in Claude: the connector plus nineteen team workflows (ideas, hook banks, scripts in a page's voice, client posts and carousels from brand facts, shoot briefs, localising, reels, creators and niches, digests, plans, reviews and reports), and making, fixing and proposing rules for videos the house way."
+    }
+  ]
+}

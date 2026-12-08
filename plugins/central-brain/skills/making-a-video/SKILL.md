@@ -1,0 +1,44 @@
+---
+name: making-a-video
+description: "Makes a video the house way: live craft, the thinking layer, the script board, then LS Builder or your own Claude makes it, and it lands in Reviews. Use for any new video, film or batch."
+---
+
+# Making a video, the house way
+
+The flow is always: **craft → script board → make it (send it to LS Builder, or make it on your own Claude) → Reviews → fix from the notes.** Central Brain gives you the live house craft, the script board, LS Builder's job queue, Reviews, and the paid tools (voice, photos, clips, transcripts) charged to the person's wallet. Mohit's craft is the rulebook: follow it over your own habits.
+
+The person sees two things arrive on their LS Builder home: the **script**, when you save it with `script_board`, and the **video**, when it lands in Reviews.
+
+## If a tool is missing
+
+These tools come from parts of LS Builder that may not be switched on for this person yet. When one isn't in your tool list, say which one in a line and carry on with the closest step by hand:
+- no `craft` → ask the person to reconnect Central Brain (it holds the rules); never make a video without the rules.
+- no `script_board` → write the script as `[HOOK] / [BEAT n · seconds · visual · on-screen text] / [CTA]` in the chat.
+- no `builder_job_send` → make it on the person's own Claude (step 4b), or stop at the approved script.
+- no `review_upload_link` / `review_add` / `review_notes` → give the render's path and ask the person to share it for review.
+- no `voice`, `transcript`, `clip_fetch`, `google_images` → say what you would have fetched; never use another account or key.
+
+## Steps
+
+1. **Read the craft for the job.** `craft` with the `format` (e.g. `vibe-edit`). It returns HOUSE-RULES.md, RULES.md, TASTE.md, the format's FORMAT.md with its crafts, and recent feedback on that format, with how fresh the repo is. Anything under **Approved, not yet synced** is already a rule. For a step later on, `craft` with `step` (script, voice, visuals, captions, music, edit, qc) gives just those rules; `craft_search` finds one ("safe area", "room tone"). Unknown format: `craft` without one lists the formats.
+2. **The thinking layer, before anything is made.**
+   - **Intent:** what the client and the viewer should feel and do, in one line. Not the brief's words: what they mean.
+   - **Look first:** the reference reels, the client's last approved videos, the footage you have (Library, `footage_search`). Note what wins.
+   - **Treatments:** two or three ways a premium editor would make it, each in two lines, with what it costs and risks.
+   - **Fit:** check each against the house rules, the format and the feedback log; drop the ones that break a rule.
+   - **Director's note:** pick one, say why in three lines, and what would make you change course. Show the person this note and wait for a yes unless they asked you to go straight through.
+3. **The visual script.** `script_board` with the hook (on frame 0, with the voice or action in the first frames), the beats (VO, on-screen text, visual, b-roll, music cue, seconds, energy, purpose), the CTA, target seconds and wpm. Fix every warning it gives. Share the link; the person approves the board.
+4. **Make it, one of two ways.** Ask the person which, unless they said.
+   - **a. Send it to LS Builder.** `builder_job_send` with the approved script as one job card (the board's "Copy as job card" text is the card). Voices come from the person as Name=voice_id pairs (`voice_list` shows the account's voices): never pick or invent one. Nothing is made until an approver says yes; tell the person the request id and that `builder_job_status` shows where it is. When the server finishes, the video lands in Reviews by itself: you don't upload it.
+   - **b. Make it on your own Claude.** Build it here from the board. Paid tools only as needed: `voice` (and `voice_timing` for word times), `transcript`, `clip_fetch` (YouTube slices), `google_images` (real photos; generated images are Codex only). `price` quotes first when a call is large. Respect the wallet: when a tool says `wallet_empty`, `service_off` or `client_budget_empty`, stop that step and tell the person who can raise it (an owner, on God mode → Wallets). Never top up or route around it.
+5. **One sample before volume.** The first video must pass review before the rest are made. Never make a batch on an unapproved sample, and never loosen a rule to get it through.
+6. **Check before review** (4b). Stills of the hook, every caption and every key moment: captions and key info inside the safe area (x 70–1010, y 250–1480), loudness −14 LUFS with true peak ≤ −1, no freeze or glitch, length right.
+7. **Into Reviews** (4b). When the video is ready: `review_upload_link` → upload → `review_add` with the title, client, page, the transcript words, the kit version and the cost. (4a needs nothing here: it arrives on its own.)
+8. **Read the notes.** `review_notes` once people have watched it; to fix them, use the fixing-a-video flow.
+9. **Keep the lesson.** If this job taught something every video should follow, use the proposing-a-rule flow. Don't edit the rules yourself.
+
+## Rules that always apply
+
+- The craft is read fresh for each job; never from memory of an earlier chat.
+- Every visual matches the words over it; dialogue is never cut mid-thought; the song plays as a song.
+- Say what each paid step costs before you run it when it's more than a few rupees.
