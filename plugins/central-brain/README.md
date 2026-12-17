@@ -1,6 +1,6 @@
 # Central Brain for Claude
 
-The connector (`https://brain.littlestorieshq.in/api/mcp`) gives Claude the brain's data. These nineteen skills teach Claude the team's workflows, so it reaches for the right tools in the right order:
+The connector (`https://brain.littlestorieshq.in/api/mcp`) gives Claude the brain's data. These twenty skills teach Claude the team's workflows, so it reaches for the right tools in the right order:
 
 | Skill | Use it for |
 | --- | --- |
@@ -20,6 +20,7 @@ The connector (`https://brain.littlestorieshq.in/api/mcp`) gives Claude the brai
 | planning-content | A week or month of posts for a page or client |
 | reviewing-the-content-mix | A month of a page or client against its DNA and its niche: do more, do less, try |
 | reporting-to-clients | Monthly or campaign reports |
+| answering-brand-dms | The Sales Inbox: who is waiting, drafting replies to brand DMs, the deals pipeline, logging a call |
 | making-a-video | A new video, film or batch the house way: live craft, the thinking layer, script board, then LS Builder or your own Claude makes it, into Reviews |
 | fixing-a-video | Review notes into a new version, every changed moment proved with stills |
 | proposing-a-rule | A lesson into a proposed rule for Mohit, with evidence (nothing goes live until he approves) |
@@ -43,4 +44,4 @@ The connector (`https://brain.littlestorieshq.in/api/mcp`) gives Claude the brai
 
 ## Changing a skill
 
-Edit the SKILL.md here and bump `version` in `.claude-plugin/plugin.json` (and in the marketplace entry at the repository root). The public copy drops the version, so Claude Code there treats every copied change as an update; the bump still matters for the zip and for anyone on the org sync. Everything in this folder is public once merged: no keys, client facts or client names. Keep each description under 200 characters with the words people actually say in it. Tool names in the skills are the connector's (`pages`, `client`, `reel`, `read_reel`, `profile`, `add_profile`, `reels`, `trends`, `my_work`, `tasks`, `projects`, `calendar`, `team`, `analytics`, `ops`, `search`, `home`, and for videos `craft`, `craft_search`, `craft_propose`, `craft_proposals`, `script_board`, `builder_job_send`, `builder_job_status`, `review_upload_link`, `review_add`, `review_notes`, `review_status`, `work_items`, `work_link`, `voice`, `transcript`, `clip_fetch`, `google_images`, `image_gen`, `video_gen`, `media_status`, `sfx`, `music`): rename one and the skills must change with it.
+Edit the SKILL.md here and bump `version` in `.claude-plugin/plugin.json` (and in the marketplace entry at the repository root). The public copy drops the version, so Claude Code there treats every copied change as an update; the bump still matters for the zip and for anyone on the org sync. Everything in this folder is public once merged: no keys, client facts or client names. Keep each description under 200 characters with the words people actually say in it. Tool names in the skills are the connector's (`pages`, `client`, `reel`, `read_reel`, `profile`, `add_profile`, `reels`, `trends`, `my_work`, `tasks`, `projects`, `calendar`, `team`, `analytics`, `ops`, `search`, `home`, `sales`, `sales_update`, and for videos `craft`, `craft_search`, `craft_propose`, `craft_proposals`, `script_board`, `builder_job_send`, `builder_job_status`, `review_upload_link`, `review_add`, `review_notes`, `review_status`, `work_items`, `work_link`, `voice`, `transcript`, `clip_fetch`, `google_images`, `image_gen`, `video_gen`, `media_status`, `sfx`, `music`): rename one and the skills must change with it.
