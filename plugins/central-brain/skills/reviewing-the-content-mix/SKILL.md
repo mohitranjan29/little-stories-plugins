@@ -22,3 +22,7 @@ description: "Reviews a month of one of our pages or clients: what we posted and
 
 - Numbers come only from the tools. Say plainly when one is not available.
 - Keep the page's identity: a winning format elsewhere is only worth trying if it fits the page's DNA.
+
+## If `pages` is missing
+
+The person has no access to Page DNA, or none to this page. Say so in one line: an owner can give it on God mode → People. Ask what buckets and mix the page aims for, and review against those. Never write as if you had read the page's DNA.

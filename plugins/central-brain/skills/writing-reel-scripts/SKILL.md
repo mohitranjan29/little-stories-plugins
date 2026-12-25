@@ -35,3 +35,7 @@ Caption: plain keywords, lower case, comma separated
 ## Checking a script someone else wrote
 
 Read the DNA (step 2), then report briefly: which bucket it belongs to, the hook type and whether the DNA uses it, the beats against the DNA's structure, spoken length against the page's length, the language mix, any don'ts or edit lessons it breaks. Then rewrite only the lines that need changing, in the page's voice.
+
+## If `pages` is missing
+
+The person has no access to Page DNA, or none to this page. Say so in one line: an owner can give it on God mode → People. Offer to write from what they can give you: two or three scripts that sound like the page, its length and its language. Mark the draft as not checked against the page's DNA. Never write as if you had read the page's DNA.

@@ -23,3 +23,7 @@ description: "Drafts a starting DNA for a new page (buckets, hooks, formats, ref
 ## Rules
 
 - Ground every choice in reels from the library, with links. Say when the niche is thin in the brain, and offer `add_profile` for the leading creators (a quick read is about 5 seconds each).
+
+## If `pages` is missing
+
+The person has no access to Page DNA, or none to this page. Say so in one line: an owner can give it on God mode → People. Leave out the neighbours in step 3, and say they were not checked, so someone with access can. Never write as if you had read the page's DNA.

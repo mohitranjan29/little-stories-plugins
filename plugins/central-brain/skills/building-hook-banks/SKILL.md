@@ -21,3 +21,11 @@ description: "Builds a bank of opening hooks for a topic or page from breakout r
 - Borrow the shape of a hook, never its words. Never copy a creator's line.
 - Hinglish and the South Indian languages go in Roman letters the way people type on WhatsApp.
 - A hook makes a promise the reel keeps: no bait the script cannot pay off.
+
+## If `pages` is missing
+
+The person has no access to Page DNA, or none to this page. Say so in one line: an owner can give it on God mode → People. Carry on without the voice step: write the hooks for the topic, and say they still need turning into the page's voice. Never write as if you had read the page's DNA.
+
+## How fresh it is
+
+Radar's creators are not read every day. Trends, flagged reels and outliers come with the date Radar last read them (`radar`): say that date next to anything you call new, rising or "this week". When it is more than three days old, say the numbers are from then, and that something newer may be missing.

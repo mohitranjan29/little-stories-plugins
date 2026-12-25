@@ -9,7 +9,7 @@ The client's brain in Central Brain is the only source of facts: sizes, prices, 
 
 ## Steps
 
-1. **Read the facts and the voice.** Call Central Brain's `client` tool (view `facts`) with a plain-words `query` ("clubhouse amenities Folium"), the `project` if there is one, `include_brand: true` and the `platform` (instagram or linkedin). For carousels add `include_principles: true`.
+1. **Read the facts and the voice.** Call Central Brain's `client` tool (view `facts`) with a plain-words `query` ("clubhouse amenities" and the project's name), the `project` if there is one, `include_brand: true` and the `platform` (instagram or linkedin). For carousels add `include_principles: true`.
 2. **See what was already made.** `client` with view `work`, `days: 60`, so you do not repeat angles or lines.
 3. **A page with its own DNA?** If the client has a Page DNA page for this channel (`pages` with no page lists them), read its `dna` and `examples` too; the DNA wins over the brand book on how a reel sounds.
 4. **Angles first.** Five one-line angles; wait for the pick unless a finished draft was asked for.
@@ -25,3 +25,9 @@ The client's brain in Central Brain is the only source of facts: sizes, prices, 
 ## Fact-checking a draft
 
 List each claim. Check it against `client` view `facts` first, then your own web search. Mark each one **supported**, **wrong** (with the fix and its source) or **not found**.
+
+## If `pages` is missing
+
+The person has no access to Page DNA, or none to this page. Say so in one line: an owner can give it on God mode → People. Follow the brand book's voice from `client`, and say the page's own DNA was not read. Never write as if you had read the page's DNA.
+
+If `client` is missing too, stop: its facts are the only source. Say which access is missing, and never write a fact from memory.

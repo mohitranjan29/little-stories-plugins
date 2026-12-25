@@ -12,3 +12,11 @@ description: "Plans a week or month of content for one of our pages or clients f
 5. **Propose the plan** as a small table: date, angle (one line), format, bucket, and why now (the trend or lesson behind it). Keep the page's mix of buckets. Fill gaps; don't stack two of the same kind on one day.
 
 The plan is a proposal: the person adds it in Projects themselves.
+
+## If `pages` is missing
+
+The person has no access to Page DNA, or none to this page. Say so in one line: an owner can give it on God mode → People. Plan from the calendar, the tasks and what they tell you about the page's buckets. Never write as if you had read the page's DNA.
+
+## How fresh it is
+
+Radar's creators are not read every day. Trends, flagged reels and outliers come with the date Radar last read them (`radar`): say that date next to anything you call new, rising or "this week". When it is more than three days old, say the numbers are from then, and that something newer may be missing.

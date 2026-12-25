@@ -26,3 +26,7 @@ description: "Turns a reference reel into a reference pack, a shot list and an e
 - The brief is for our page or client, in its voice and world: keep the mechanism, change the subject.
 - Keep it to what a shoot team can act on: no essays, one line per shot.
 - Show the reference pack with `show_reels` (the reference first) so the team can play each one.
+
+## If `pages` is missing
+
+The person has no access to Page DNA, or none to this page. Say so in one line: an owner can give it on God mode → People. Ask for the page's voice, length and audience in a few lines, and brief from those. Never write as if you had read the page's DNA.

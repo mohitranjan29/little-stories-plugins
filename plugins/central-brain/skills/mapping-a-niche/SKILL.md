@@ -31,3 +31,11 @@ When it is for a pitch, add our side: `analytics` view `page` for any page of ou
 Say plainly when a number is not available. Never invent results.
 
 Show the winning reels with `show_reels` (a section for what wins, one per leading creator) rather than as lists of links.
+
+## If `pages` is missing
+
+The person has no access to Page DNA, or none to this page. Say so in one line: an owner can give it on God mode → People. For the pitch, leave out what our reels taught us, and say so. Never write as if you had read the page's DNA.
+
+## How fresh it is
+
+Radar's creators are not read every day. Trends, flagged reels and outliers come with the date Radar last read them (`radar`): say that date next to anything you call new, rising or "this week". When it is more than three days old, say the numbers are from then, and that something newer may be missing.

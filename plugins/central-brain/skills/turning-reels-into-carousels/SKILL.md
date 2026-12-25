@@ -20,3 +20,7 @@ description: "Turns a reel or a topic into an Instagram or LinkedIn carousel for
 
 - Every number, size, date, amenity and RERA number comes only from `client` view `facts`. Never guess.
 - Follow the brand book's voice and never-say words.
+
+## If `pages` is missing
+
+The person has no access to Page DNA, or none to this page. Say so in one line: an owner can give it on God mode → People. Ask for a few of the page's own posts and follow their voice. Never write as if you had read the page's DNA.

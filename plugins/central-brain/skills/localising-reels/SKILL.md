@@ -21,3 +21,7 @@ description: "Adapts a winning reel for one of our language pages (Hindi, Malaya
 
 - Never translate word for word. A line that is funny in Hindi may need a different joke in Malayalam.
 - Borrow the mechanism, not the creator's words: the result must be our page's own reel.
+
+## If `pages` is missing
+
+The person has no access to Page DNA, or none to this page. Say so in one line: an owner can give it on God mode → People. Ask for two or three of the page's own scripts and follow how they talk. Never write as if you had read the page's DNA.

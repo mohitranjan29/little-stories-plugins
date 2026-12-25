@@ -23,7 +23,7 @@ Ideas come from three places in Central Brain: what the team saved (the learning
 ## Shorter asks
 
 - **"Which format should this be?"** Steps 1 and 3 only, for the topic's niche. Recommend one format, with three example reels that beat usual, and say when the second-best format would be better.
-- **"What should our pages jump on this week?"** `pages` view `list`, then `trends` view `topics` for each page's niche (or `trends` view `outliers` with the page). Give each page one trend, the angle and a first line in its voice. Skip a page when nothing honestly fits.
+- **"What should our pages jump on this week?"** `pages` view `list`, then `trends` view `topics` for each page's niche (or `trends` view `outliers` with the page). Give each page one trend, the angle and a first line in its voice. Open with the date Radar last read its creators. Skip a page when nothing honestly fits.
 
 ## Rules
 
@@ -32,3 +32,11 @@ Ideas come from three places in Central Brain: what the team saved (the learning
 - Every idea must fit a bucket in the page's DNA. Say so when one is a stretch.
 - "Team" saves are mostly from a few people. Say that when the set is thin (fewer than about 20 reels), and widen to `scope: "all"`.
 - Show the source reels with `show_reels` (one section per bucket) rather than as a list of links.
+
+## If `pages` is missing
+
+The person has no access to Page DNA, or none to this page. Say so in one line: an owner can give it on God mode → People. Give ideas for the niche from the library and trends, and ask for the page's buckets and audience before you group them. Never write as if you had read the page's DNA.
+
+## How fresh it is
+
+Radar's creators are not read every day. Trends, flagged reels and outliers come with the date Radar last read them (`radar`): say that date next to anything you call new, rising or "this week". When it is more than three days old, say the numbers are from then, and that something newer may be missing.

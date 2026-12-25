@@ -23,7 +23,7 @@ The connector (`https://brain.littlestorieshq.in/api/mcp`) gives Claude the brai
 | answering-brand-dms | The Sales Inbox: who is waiting, drafting replies to brand DMs, the deals pipeline, logging a call |
 | making-a-video | A new video, film or batch the house way: live craft, the thinking layer, script board, then LS Builder or your own Claude makes it, into Reviews |
 | fixing-a-video | Review notes into a new version, every changed moment proved with stills |
-| proposing-a-rule | A lesson into a proposed rule for Mohit, with evidence (nothing goes live until he approves) |
+| proposing-a-rule | A lesson into a proposed rule for the craft approver, with evidence (nothing goes live until they approve) |
 
 ## Install
 
